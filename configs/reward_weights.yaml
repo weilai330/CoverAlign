@@ -1,0 +1,6 @@
+weights:
+  pickscore: 0.35
+  hpsv2: 0.30
+  aesthetic: 0.20
+  clip_score: 0.15
+normalization: per_prompt_zscore

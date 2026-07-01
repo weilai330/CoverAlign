@@ -1,0 +1,14 @@
+# Lightweight GRPO-style stage design.
+# Implementation path: sample K candidates per prompt, compute group-normalized
+# reward, then convert high/low group members to online preference pairs for
+# another short DPO-LoRA update.
+base_lora_dir: outputs/sdxl_dpo_lora
+output_dir: outputs/sdxl_dpo_grpo_style_lora
+group_size: 4
+online_rounds: 2
+pairs_per_prompt: 1
+reward_weights:
+  pickscore: 0.35
+  hpsv2: 0.30
+  aesthetic: 0.20
+  clip_score: 0.15

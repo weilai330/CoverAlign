@@ -1,0 +1,14 @@
+torch
+transformers
+accelerate
+diffusers>=0.25.0
+peft
+datasets
+safetensors
+pillow
+torchvision
+numpy
+tqdm
+wandb
+tensorboard
+bitsandbytes
